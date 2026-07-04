@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Aura Migraine Tracker</title>
+  <meta name="description" content="Privacy Policy for the Aura Migraine Tracker mobile application." />
+  <style>
+    :root {
+      --bg: #0a0a0c;
+      --panel: #121217;
+      --text: #e8e8ea;
+      --muted: #9a9aa3;
+      --accent: #7fd1b8;
+      --border: #23232b;
+      --max: 760px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 17px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 48px 22px 96px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 28px;
+      margin-bottom: 32px;
+    }
+    h1 {
+      font-size: 30px;
+      margin: 0 0 6px;
+      letter-spacing: -0.01em;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0;
+    }
+    .meta {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .meta b { color: var(--text); font-weight: 600; }
+    .lang-toggle {
+      display: inline-flex;
+      margin-top: 22px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      background: var(--panel);
+    }
+    .lang-toggle button {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 14px;
+      padding: 8px 18px;
+      cursor: pointer;
+      transition: color .15s, background .15s;
+    }
+    .lang-toggle button.active {
+      color: #0a0a0c;
+      background: var(--accent);
+    }
+    h2 {
+      font-size: 20px;
+      margin: 40px 0 12px;
+      letter-spacing: -0.005em;
+    }
+    h3 { font-size: 17px; margin: 24px 0 8px; color: var(--text); }
+    p { margin: 0 0 14px; color: #d6d6da; }
+    ul { margin: 0 0 16px; padding-left: 22px; }
+    li { margin-bottom: 6px; color: #d6d6da; }
+    code {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    a { color: var(--accent); }
+    a:hover { text-decoration: none; }
+    .callout {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      padding: 16px 18px;
+      border-radius: 8px;
+      margin: 20px 0;
+    }
+    .callout p { margin: 0; color: var(--text); }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 40px 0; }
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lang { display: none; }
+    .lang.active { display: block; }
+    .toc {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 22px;
+      margin: 24px 0 8px;
+    }
+    .toc h2 { margin: 0 0 8px; font-size: 14px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+    .toc ol { margin: 0; padding-left: 22px; }
+    .toc li { margin-bottom: 4px; font-size: 15px; }
+    @media print {
+      body { background: #fff; color: #000; }
+      .lang-toggle, .toc { display: none !important; }
+      .lang { display: block !important; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1 id="top">Privacy Policy</h1>
+      <p class="subtitle">Aura — Migraine Tracker</p>
+
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="en" class="active">English</button>
+        <button type="button" data-lang="ru">Русский</button>
+      </div>
+
+      <div class="meta">
+        <span><b>Effective date:</b> <span data-en="July 4, 2026" data-ru="4 июля 2026 г.">July 4, 2026</span></span>
+        <span><b>Developer:</b> Sergei Kolos</span>
+        <span><b>Contact:</b> <a href="mailto:sergei.kolos.personal@gmail.com">sergei.kolos.personal@gmail.com</a></span>
+      </div>
+    </header>
+
+    <!-- ============ ENGLISH ============ -->
+    <div class="lang active" lang="en">
+      <div class="callout">
+        <p><strong>The short version:</strong> Aura stores your data <em>only on your device</em>. We do not run any servers, we do not collect, transmit, or sell your data, and we do not use analytics, advertising, or tracking SDKs.</p>
+      </div>
+
+      <div class="toc">
+        <h2>Contents</h2>
+        <ol>
+          <li><a href="#en-overview">Overview</a></li>
+          <li><a href="#en-collect">Information We Collect</a></li>
+          <li><a href="#en-storage">How Your Data Is Stored</a></li>
+          <li><a href="#en-use">How We Use Information</a></li>
+          <li><a href="#en-backup">Backup &amp; Export</a></li>
+          <li><a href="#en-notifications">Notifications</a></li>
+          <li><a href="#en-permissions">Permissions</a></li>
+          <li><a href="#en-third">Third-Party Services</a></li>
+          <li><a href="#en-retention">Data Retention &amp; Deletion</a></li>
+          <li><a href="#en-children">Children&rsquo;s Privacy</a></li>
+          <li><a href="#en-rights">Your Rights</a></li>
+          <li><a href="#en-changes">Changes to This Policy</a></li>
+          <li><a href="#en-contact">Contact</a></li>
+        </ol>
+      </div>
+
+      <h2 id="en-overview">1. Overview</h2>
+      <p>Aura (&ldquo;the App&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) is a local-first migraine tracking application developed by Sergei Kolos. The App lets you log migraine episodes, track daily protective habits, and review your history through a heatmap and statistics.</p>
+      <p>This Privacy Policy explains what information the App records, where it is stored, and the choices you have. By using the App, you agree to the practices described here.</p>
+
+      <h2 id="en-collect">2. Information We Collect</h2>
+      <p>The App does <strong>not</strong> require an account, an email address, a phone number, or any personal identifier. You never identify yourself to us.</p>
+      <p>The App records the following information <em>that you enter yourself</em>, stored locally on your device:</p>
+      <ul>
+        <li><strong>Migraine entries</strong> — date and time, intensity, aura, pain side and character, medication taken (including an optional medication name and dose you may type in), triggers you select, and any free-text notes you choose to write.</li>
+        <li><strong>Habit completions</strong> — which built-in or custom habits you completed and when.</li>
+        <li><strong>Custom triggers</strong> — trigger names and emojis you create.</li>
+        <li><strong>Settings</strong> — your notification and sound preferences.</li>
+        <li><strong>Install date</strong> — the date the App was first opened, used to show your migraine-free streak.</li>
+      </ul>
+      <p>The App does <strong>not</strong> collect device identifiers, location, contact lists, photos, biometric data, advertising identifiers, or any background telemetry.</p>
+
+      <h2 id="en-storage">3. How Your Data Is Stored</h2>
+      <p>All of your data is kept in an on-device SQLite database and the operating system&rsquo;s local preferences storage. The App contains <strong>no network code</strong> and makes <strong>no outbound requests</strong>. Your information never leaves your device unless you explicitly export a backup yourself (see below).</p>
+
+      <h2 id="en-use">4. How We Use Information</h2>
+      <p>The information you enter is used only to:</p>
+      <ul>
+        <li>Display your migraine history, heatmap, and statistics;</li>
+        <li>Calculate streaks and summaries;</li>
+        <li>Schedule local reminders at times you enable.</li>
+      </ul>
+      <p>No automated profiling is performed, and no data is shared with anyone.</p>
+
+      <h2 id="en-backup">5. Backup &amp; Export</h2>
+      <p>The App offers an optional, <strong>user-initiated</strong> backup feature. When you turn it on and tap &ldquo;Back up now&rdquo;, the App writes a copy of its local database file to a storage location on your device that you control. This file is <em>yours</em>: once written, it is outside the App&rsquo;s control. You are responsible for where you store, share, or delete exported backup files.</p>
+      <p>The App never uploads backups anywhere. There is no cloud sync.</p>
+
+      <h2 id="en-notifications">6. Notifications</h2>
+      <p>The App can show optional local reminders for habit windows and repeating counters. These notifications are <strong>scheduled entirely on your device</strong> through the operating system. No push tokens are generated and no messages are sent from a server. You can turn notifications off at any time in the App&rsquo;s Settings, or revoke the notification permission in your system settings.</p>
+
+      <h2 id="en-permissions">7. Permissions</h2>
+      <p>The App requests only the permissions needed for the features above:</p>
+      <ul>
+        <li><strong>Notifications</strong> (Android &amp; iOS) — to deliver optional local reminders.</li>
+        <li><strong>Run at startup / receive boot completed</strong> (Android) — to re-schedule reminders after the device restarts.</li>
+        <li><strong>Schedule exact alarms</strong> (Android) — so reminders fire on time. You can withdraw this in system settings; reminders will then use a less precise timing.</li>
+      </ul>
+      <p>No microphone, camera, location, contacts, storage-scanning, or background-data permissions are requested.</p>
+
+      <h2 id="en-third">8. Third-Party Services</h2>
+      <p>The App uses the following open-source software libraries that run entirely on your device: <code>flutter_local_notifications</code>, <code>drift</code> (local database), <code>shared_preferences</code>, and <code>timezone</code>. None of these transmit your data.</p>
+      <p>The App does <strong>not</strong> use Google Analytics, Firebase, crash-reporting services (such as Crashlytics or Sentry), advertising networks, or any other third-party service that could collect information about you.</p>
+
+      <h2 id="en-retention">9. Data Retention &amp; Deletion</h2>
+      <p>Your data is retained on your device for as long as you keep the App installed. You can delete all data at any time by:</p>
+      <ul>
+        <li>Opening <strong>Settings &rarr; Reset</strong> inside the App, which permanently erases all entries, habits, custom triggers, and settings; or</li>
+        <li>Uninstalling the App, which removes the local database.</li>
+      </ul>
+      <p>Because we have no copy of your data, deletion on your device is final and complete.</p>
+
+      <h2 id="en-children">10. Children&rsquo;s Privacy</h2>
+      <p>The App is a general-purpose health-tracking tool and is not directed at children under the age of 13 (or the equivalent minimum age in your country). We do not knowingly collect any information from anyone. If you believe a child has provided information to the App, be assured that it remains only on that device and can be removed by uninstalling.</p>
+
+      <h2 id="en-rights">11. Your Rights</h2>
+      <p>Because no data is ever transmitted to us, the data-protection rights granted by laws such as the GDPR (EU/UK) and CCPA (California) are exercised directly on your device: you can access, export (via backup), and erase your data using the App or by uninstalling it. There is no server-side record to correct or port.</p>
+      <p>If you have questions about your rights, contact us at the address below.</p>
+
+      <h2 id="en-changes">12. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy if the App&rsquo;s functionality changes. The &ldquo;Effective date&rdquo; at the top of this page indicates when the policy was last revised. Continuing to use the App after a change means you accept the updated policy.</p>
+
+      <h2 id="en-contact">13. Contact</h2>
+      <p>If you have any questions about this Privacy Policy or your data, please contact:</p>
+      <p>
+        Sergei Kolos<br />
+        Email: <a href="mailto:sergei.kolos.personal@gmail.com">sergei.kolos.personal@gmail.com</a><br />
+        Issues: <a href="https://github.com/sergei-kolos/migraine-tracker/issues" target="_blank" rel="noopener">github.com/sergei-kolos/migraine-tracker/issues</a>
+      </p>
+    </div>
+
+    <!-- ============ РУССКИЙ ============ -->
+    <div class="lang" lang="ru">
+      <div class="callout">
+        <p><strong>Кратко:</strong> Aura хранит ваши данные <em>только на устройстве</em>. У нас нет серверов, мы не собираем, не передаём и не продаём ваши данные, не используем аналитику, рекламу или трекинг-SDK.</p>
+      </div>
+
+      <div class="toc">
+        <h2>Содержание</h2>
+        <ol>
+          <li><a href="#ru-overview">Общие сведения</a></li>
+          <li><a href="#ru-collect">Какие данные мы собираем</a></li>
+          <li><a href="#ru-storage">Где хранятся данные</a></li>
+          <li><a href="#ru-use">Как используются данные</a></li>
+          <li><a href="#ru-backup">Резервное копирование и экспорт</a></li>
+          <li><a href="#ru-notifications">Уведомления</a></li>
+          <li><a href="#ru-permissions">Разрешения</a></li>
+          <li><a href="#ru-third">Сторонние сервисы</a></li>
+          <li><a href="#ru-retention">Хранение и удаление данных</a></li>
+          <li><a href="#ru-children">Конфиденциальность детей</a></li>
+          <li><a href="#ru-rights">Ваши права</a></li>
+          <li><a href="#ru-changes">Изменения политики</a></li>
+          <li><a href="#ru-contact">Контакты</a></li>
+        </ol>
+      </div>
+
+      <h2 id="ru-overview">1. Общие сведения</h2>
+      <p>Aura («Приложение», «мы») — это локальное приложение для отслеживания мигреней, разработанное Сергеем Колосом. Приложение позволяет записывать эпизоды мигрени, отмечать ежедневные защитные привычки и анализировать историю через тепловую карту и статистику.</p>
+      <p>Настоящая Политика конфиденциальности объясняет, какие данные записывает Приложение, где они хранятся и какие у вас есть возможности. Используя Приложение, вы соглашаетесь с описанными практиками.</p>
+
+      <h2 id="ru-collect">2. Какие данные мы собираем</h2>
+      <p>Приложение <strong>не требует</strong> учётной записи, адреса электронной почты, номера телефона или иного личного идентификатора. Вы нигде не сообщаете нам свои данные.</p>
+      <p>Приложение записывает следующие сведения, <em>которые вы вводите сами</em>, локально на устройстве:</p>
+      <ul>
+        <li><strong>Записи о мигрени</strong> — дата и время, интенсивность, аура, сторона и характер боли, приём лекарства (включая необязательные название и дозу, которые вы можете ввести), выбранные триггеры и любые заметки, которые вы пожелаете написать.</li>
+        <li><strong>Отметки привычек</strong> — какие встроенные или пользовательские привычки вы выполнили и когда.</li>
+        <li><strong>Свои триггеры</strong> — названия и эмодзи создаваемых вами триггеров.</li>
+        <li><strong>Настройки</strong> — ваши предпочтения по уведомлениям и звуку.</li>
+        <li><strong>Дата установки</strong> — день первого запуска Приложения, используется для подсчёта дней без мигрени.</li>
+      </ul>
+      <p>Приложение <strong>не</strong> собирает идентификаторы устройства, местоположение, список контактов, фотографии, биометрию, рекламные идентификаторы и любую фоновую телеметрию.</p>
+
+      <h2 id="ru-storage">3. Где хранятся данные</h2>
+      <p>Все ваши данные находятся в локальной базе данных SQLite на устройстве и в системном хранилище настроек. В Приложении <strong>нет сетевого кода</strong>, оно <strong>не выполняет никаких исходящих запросов</strong>. Ваши данные не покидают устройство, пока вы сами не экспортируете резервную копию (см. ниже).</p>
+
+      <h2 id="ru-use">4. Как используются данные</h2>
+      <p>Введённая информация используется только для того, чтобы:</p>
+      <ul>
+        <li>показывать историю мигреней, тепловую карту и статистику;</li>
+        <li>считать серии (streak) и сводки;</li>
+        <li>планировать локальные напоминания в разрешённое вами время.</li>
+      </ul>
+      <p>Автоматическое профилирование не выполняется, данные никому не передаются.</p>
+
+      <h2 id="ru-backup">5. Резервное копирование и экспорт</h2>
+      <p>В Приложении есть опциональная функция резервного копирования, <strong>запускаемая пользователем</strong>. Когда вы её включаете и нажимаете «Создать копию», Приложение записывает копию своей локальной базы в выбранное вами место на устройстве. Этот файл — <em>ваш</em>: после записи он больше не контролируется Приложением. Вы сами несёте ответственность за то, где хранить, кому передавать и как удалять экспортированные копии.</p>
+      <p>Приложение никогда ничего не загружает в сеть. Облачной синхронизации нет.</p>
+
+      <h2 id="ru-notifications">6. Уведомления</h2>
+      <p>Приложение может показывать необязательные локальные напоминания для окон привычек и повторяющихся счётчиков. Эти уведомления <strong>планируются полностью на устройстве</strong> средствами операционной системы. Никакие push-токены не создаются и сообщения с сервера не приходят. Уведомления можно отключить в настройках Приложения или отозвать разрешение в системных настройках.</p>
+
+      <h2 id="ru-permissions">7. Разрешения</h2>
+      <p>Приложение запрашивает только разрешения, необходимые для описанных функций:</p>
+      <ul>
+        <li><strong>Уведомления</strong> (Android и iOS) — для необязательных локальных напоминаний.</li>
+        <li><strong>Запуск при старте устройства</strong> (Android) — для перепланирования напоминаний после перезагрузки.</li>
+        <li><strong>Планирование точных будильников</strong> (Android) — чтобы напоминания приходили вовремя. Вы можете отозвать это разрешение в системных настройках; тогда будет использоваться менее точное время.</li>
+      </ul>
+      <p>Разрешения на микрофон, камеру, местоположение, контакты, сканирование хранилища и фоновую передачу данных не запрашиваются.</p>
+
+      <h2 id="ru-third">8. Сторонние сервисы</h2>
+      <p>Приложение использует следующие библиотеки с открытым кодом, работающие полностью на устройстве: <code>flutter_local_notifications</code>, <code>drift</code> (локальная БД), <code>shared_preferences</code> и <code>timezone</code>. Ни одна из них не передаёт ваши данные.</p>
+      <p>Приложение <strong>не</strong> использует Google Analytics, Firebase, сервисы отчётов об ошибках (Crashlytics, Sentry), рекламные сети и любые иные сторонние сервисы, способные собирать информацию о вас.</p>
+
+      <h2 id="ru-retention">9. Хранение и удаление данных</h2>
+      <p>Ваши данные хранятся на устройстве, пока установлено Приложение. Удалить все данные можно в любой момент:</p>
+      <ul>
+        <li>через <strong>Настройки → Сброс</strong> в Приложении — это безвозвратно стирает все записи, привычки, пользовательские триггеры и настройки; либо</li>
+        <li>удалив Приложение, что убирает локальную базу данных.</li>
+      </ul>
+      <p>Поскольку копии ваших данных у нас нет, удаление на устройстве окончательно и полностью.</p>
+
+      <h2 id="ru-children">10. Конфиденциальность детей</h2>
+      <p>Приложение — это общий инструмент для отслеживания здоровья и не предназначено для детей младше 13 лет (или эквивалентного минимального возраста в вашей стране). Мы сознательно не собираем информацию ни от кого. Если вы считаете, что ребёнок ввёл данные в Приложение, знайте: они остаются только на этом устройстве и могут быть удалены удалением Приложения.</p>
+
+      <h2 id="ru-rights">11. Ваши права</h2>
+      <p>Поскольку данные никогда не передаются нам, права по защите данных (GDPR в ЕС/Великобритании, CCPA в Калифорнии и аналогичные законы) реализуются прямо на устройстве: вы можете просматривать, экспортировать (через резервную копию) и удалять данные средствами Приложения или его удалением. Серверной записи, которую нужно было бы исправлять или переносить, не существует.</p>
+      <p>Если у вас есть вопросы о правах, свяжитесь с нами по адресу ниже.</p>
+
+      <h2 id="ru-changes">12. Изменения политики</h2>
+      <p>Мы можем обновлять настоящую Политику конфиденциальности при изменении функций Приложения. «Дата вступления в силу» вверху страницы указывает, когда политика была последний раз пересмотрена. Продолжение использования Приложения после изменений означает согласие с обновлённой политикой.</p>
+
+      <h2 id="ru-contact">13. Контакты</h2>
+      <p>Если у вас есть вопросы по Политике конфиденциальности или вашим данным, свяжитесь с нами:</p>
+      <p>
+        Сергей Колос<br />
+        Email: <a href="mailto:sergei.kolos.personal@gmail.com">sergei.kolos.personal@gmail.com</a><br />
+        Issues: <a href="https://github.com/sergei-kolos/migraine-tracker/issues" target="_blank" rel="noopener">github.com/sergei-kolos/migraine-tracker/issues</a>
+      </p>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Sergei Kolos — Aura Migraine Tracker. This document is provided for informational purposes and does not constitute legal advice.</p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll('.lang-toggle button');
+      var blocks = document.querySelectorAll('.lang');
+      var dateNode = document.querySelector('[data-en]');
+      function setLang(lang) {
+        blocks.forEach(function (el) {
+          el.classList.toggle('active', el.getAttribute('lang') === lang);
+        });
+        buttons.forEach(function (b) {
+          b.classList.toggle('active', b.dataset.lang === lang);
+        });
+        if (dateNode) {
+          dateNode.textContent = lang === 'ru' ? dateNode.dataset.ru : dateNode.dataset.en;
+        }
+        document.documentElement.lang = lang;
+        try { localStorage.setItem('aura-pp-lang', lang); } catch (e) {}
+      }
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () { setLang(b.dataset.lang); });
+      });
+      var saved = null;
+      try { saved = localStorage.getItem('aura-pp-lang'); } catch (e) {}
+      if (saved) setLang(saved);
+    })();
+  </script>
+</body>
+</html>
